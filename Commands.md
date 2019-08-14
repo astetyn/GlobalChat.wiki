@@ -1,6 +1,6 @@
 # Welcome to the GlobalChat wiki!
 
-**Commands usage:*** 
+**Commands usage:** 
 
 * `/msg <receiver> <message>`
 * Sends private message to receiver. (_Can be seen with socialspy_)
