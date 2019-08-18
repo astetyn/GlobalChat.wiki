@@ -1,5 +1,7 @@
 # Welcome to the GlobalChat wiki!
 
+Note that these permissions must be active in bungeecord context.
+
 **Commands usage:** 
 
 * `/msg <receiver> <message>`
@@ -12,7 +14,7 @@
 * Ignores all incoming messages from ignored player.
 
 * `/setcolor <index> [nickname]`
-* Set color for chat.
+* Set color for chat. Without globalchat.setcolor permission player won't have a color.
 * _Require permission:_ globalchat.setcolor _or_ globalchat.setcolor.others
 
 * `/gkick <nickname> [reason]`
@@ -25,7 +27,7 @@
 
 * `/muteall`
 * Mute all players. Cant send any type of message.
-* _Require permission:_ globalchat.mute
+* _Require permission:_ globalchat.muteall
 
 * `/unmute <nickname>`
 * Unmute player.
