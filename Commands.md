@@ -40,3 +40,8 @@ Note that these permissions must be active in bungeecord context.
 * `/a`
 * Turn ON/OFF admin chat.
 * _Require permission:_ globalchat.adminchat (_With this permission your messages wont be checked by message checker_)
+
+`/nick <nickname> [playersName]`
+* Change the nickname of player in global messages.
+* If nickname is "delete" f.e. /nick delete, then the nickname will be erased.
+_Require permission:_ globalchat.changenick
