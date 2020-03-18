@@ -2,6 +2,8 @@
 
 Note that these permissions must be active in bungeecord context.
 
+If you don't have time and you just want to give admin-permissions, give _globalchat.admin_.
+
 **Commands usage:** 
 
 `/msg <receiver> <message>`
@@ -15,13 +17,13 @@ Note that these permissions must be active in bungeecord context.
 
 `/setcolor <index> [nickname]`
 * Set color for chat. Without globalchat.setcolor permission player won't have a color.
-* _Require permission:_ globalchat.setcolor _or_ globalchat.setcolor.others
+* _Require permission:_ globalchat.setcolor _or_ globalchat.admin for [nickname]
 
 `/gkick <nickname> [reason]`
 * Kick player from proxy.
 * _Require permission:_ globalchat.kick
 
-`/mute <nickname> [duration in seconds]`
+`/mute <nickname>`
 * Mute player. Cant send any type of message.
 * _Require permission:_ globalchat.mute
 
@@ -43,5 +45,9 @@ Note that these permissions must be active in bungeecord context.
 
 `/nick <nickname> [playersName]`
 * Change the nickname of player in global messages.
-* If nickname is "delete" f.e. /nick delete, then the nickname will be erased.
+* If nickname is "delete" e.g. /nick delete, then the nickname will be erased.
 * _Require permission:_ globalchat.changenick
+
+`/gcreload`
+* Reloads the config.
+* _Require permission:_ globalchat.admin
