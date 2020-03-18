@@ -2,7 +2,8 @@
 
 Note that these permissions must be active in bungeecord context.
 
-If you don't have time and you just want to give admin-permissions, give _globalchat.admin_.
+If you don't have time and you just want to give admin-permissions, give _globalchat.admin_ or
+_globalchat.helper_ for basic permissions.
 
 **Commands usage:** 
 
