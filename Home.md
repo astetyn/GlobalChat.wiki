@@ -1,3 +1,3 @@
 Welcome to the GlobalChat wiki!
 
-For command list and how to use them: [GlobalChat Commands + Permissions](https://github.com/astetyn/GlobalChat/wiki/Commands)
+For download and wiki go to: **https://www.spigotmc.org/resources/globalchat.76417/**
